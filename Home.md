@@ -27,3 +27,4 @@
 * * olderThan8Months (red)
 * * noContacts (dark grey)
 * I can flag a **TERRITORY** with **noContacts**
+* I can export everything as XLSX Worksheet: https://docs.rs/rust_xlsxwriter/latest/rust_xlsxwriter/

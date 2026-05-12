@@ -1,5 +1,7 @@
 # Notes
 
+## Objects
+
 * **mapDesign** = polygons and more
 * **assignee** = person or group (flag "group"), name (one special is "Congregation", which will not be published)
 * **registry** = person, start and end, only registration flag
@@ -28,3 +30,17 @@
 * * noContacts (dark grey)
 * I can flag a **TERRITORY** with **noContacts**
 * I can export everything as XLSX Worksheet: https://docs.rs/rust_xlsxwriter/latest/rust_xlsxwriter/
+
+# Developer Notes
+
+Install PHP on Windows for local testing
+
+````cmd
+choco install php
+````
+
+Then inside a folder run ...
+
+````cmd
+php -S localhost:80
+````

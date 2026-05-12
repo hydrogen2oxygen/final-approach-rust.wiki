@@ -1,9 +1,9 @@
 # Notes
 
-* mapDesign = polygons and more
-* assignee = person or group (flag "group"), name (one special is "Congregation", which will not be published)
-* registry = person, start and end, only registration flag
-* territory = contains working data, mapDesign + list of registry, flags ("no contacts" for foreign languages)
+* **mapDesign** = polygons and more
+* **assignee** = person or group (flag "group"), name (one special is "Congregation", which will not be published)
+* **registry** = person, start and end, only registration flag
+* **territory** = contains working data, mapDesign + list of registry, flags ("no contacts" for foreign languages)
 
 ## Workflow
 
@@ -16,3 +16,7 @@
 
 ### Manager Persona
 * I switch to the **Manager Persona** with **F3**
+* As a **MANAGER** I click on a territory map and a modular dialog opens
+* I assign a preacher (**ASSIGNEE**) to a territory and a new **RegistryEntry** appears. If more than 20 entries exist, the first in the list will be deleted.
+* If a preacher does not exist, I can enter the new name into the inputfield
+* I can also **flag** it as a **GROUP**

@@ -12,11 +12,18 @@
 * As a **DESIGNER** I draw polygons on a map
 * With **CTRL+S** I can **save** them
 * And I can exit the **drawingMode** with **ESC**
-* I click on a polygon and assign it to a territory, inside a modal dialog I enter the number and name. If the territory already exist, I receive a warning, but still I can re-assign it
+* I click on a polygon and assign it to a **TERRITORY**, inside a modal dialog I enter the number and name. If the territory already exist, I receive a warning, but still I can re-assign it
 
 ### Manager Persona
 * I switch to the **Manager Persona** with **F3**
-* As a **MANAGER** I click on a territory map and a modular dialog opens
+* As a **MANAGER** I click on a map and a modular dialog opens
 * I assign a preacher (**ASSIGNEE**) to a territory and a new **RegistryEntry** appears. If more than 20 entries exist, the first in the list will be deleted.
-* If a preacher does not exist, I can enter the new name into the inputfield
-* I can also **flag** it as a **GROUP**
+* If a ASSIGNEE does not exist, I can enter the new name into the inputfield
+* I can also **flag** an **ASSIGNEE** as a **GROUP**
+* I see the **name** of the **ASSIGNEE** in the map inside the polygon of a territory
+* Territories assigned to the Congregation are green, every other is
+* * assigned (blue)
+* * olderThan4Months (orange)
+* * olderThan8Months (red)
+* * noContacts (dark grey)
+* I can flag a **TERRITORY** with **noContacts**

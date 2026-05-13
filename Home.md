@@ -30,7 +30,12 @@
 * * olderThan8Months (red)
 * * noContacts (dark grey)
 * I can flag a **TERRITORY** with **noContacts**
-* I can export everything as XLSX Worksheet: https://docs.rs/rust_xlsxwriter/latest/rust_xlsxwriter/
+* I can **export** everything as **XLSX Worksheet**: https://docs.rs/rust_xlsxwriter/latest/rust_xlsxwriter/
+* Whenever I make a change, a DISK symbol appears, so I know there is something to be done in order to sync it with the server
+* * Saving syncs only maps to the server, nothing else
+* * A map is a mapDesign.json object with a UUID, which contains data like NUMBER and NAME of the territory and the ASSIGNED DATE (yet no names, no point markers)
+
+
 
 # Developer Notes
 

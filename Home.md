@@ -16,6 +16,7 @@
 * And I can exit the **drawingMode** with **ESC**
 * I click on a polygon and assign it to a **TERRITORY**, inside a modal dialog I enter the number and name. If the territory already exist, I receive a warning, but still I can re-assign it
 * I click on a polygon and **DELETE button** appears on top of the screen, which deletes the map directly, but only if it is not assigned to a **TERRITORY**. I can do that with **DEL key** as well.
+* I can delete a map design without a territory directly, without security question
 
 ### Manager Persona
 * I switch to the **Manager Persona** with **F3**

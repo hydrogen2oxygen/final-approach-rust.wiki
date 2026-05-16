@@ -23,6 +23,7 @@
 * I switch to the **Manager Persona** with **F3**
 * As a **MANAGER** I click on a map and a modular dialog opens
 * I assign a preacher (**ASSIGNEE**) to a territory and a new **RegistryEntry** appears. If more than 20 entries exist, the first in the list will be deleted.
+* I can "register" a **TERRITORY** and a new **RegistryEntry** will be added, flagged as "registered". This does not change the time limit an assignee has to work the territory.
 * If a ASSIGNEE does not exist, I can enter the new name into the inputfield
 * I can also **flag** an **ASSIGNEE** as a **GROUP**
 * I see the **name** of the **ASSIGNEE** in the map inside the polygon of a territory
@@ -37,8 +38,25 @@
 * Whenever I make a change, a DISK symbol appears, so I know there is something to be done in order to sync it with the server
 * * Saving syncs only maps to the server, nothing else
 * * A map is a mapDesign.json object with a UUID, which contains data like NUMBER and NAME of the territory and the ASSIGNED DATE (yet no names, no point markers)
+* A button shows all territories in a modal dialog
+* * When I click on a territory button, I can see details of that territory, a table of **RegistryEntry** and the **ASSIGNEE**
+* * I can delete here in this table single **RegistryEntry** or correct the time
+* A button shows all **ASSIGNEE** in a modal dialog
+* * each assignee is displayed in a table, with some details like how many territories they have
+* * an action button allows me to copy details of it into my ClipBoard, which contains some details like ...
 
+````text
+Dear Brother/Sister <name>,
+your personal site with your assigned territories can be found here:
+<url>
 
+and you have currently these territories assigned to you:
+2010 City A
+2020 City A (*)
+3010 ...
+
+please note that the territories with the asterisk have notes.
+````
 
 # Developer Notes
 

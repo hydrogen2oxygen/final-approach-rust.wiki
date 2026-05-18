@@ -41,8 +41,12 @@
 * A button shows all territories in a modal dialog
 * * When I click on a territory button, I can see details of that territory, a table of **RegistryEntry** and the **ASSIGNEE**
 * * I can delete here in this table single **RegistryEntry** or correct the time
+* When I make a change in the **Registry** a new button appears showing me that a **SYNCHRONIZATION** is necessary.
+* * The **SYNCHRONIZATION** with a remote website is done asynchronously and I get a confirmation if everything is in sync
 * A button shows all **ASSIGNEE** in a modal dialog
-* * each assignee is displayed in a table, with some details like how many territories they have
+* * each assignee is displayed in a table, with some details like how many territories they have (for example if sync was done)
+* * I can flag an **ASSIGNEE** as a **GROUP**
+* * I can assign an **ASSIGNEE** to a **GROUP** (which is another assignee flagged as a group)
 * * an action button allows me to copy details of it into my ClipBoard, which contains some details like ...
 
 ````text
@@ -57,6 +61,17 @@ and you have currently these territories assigned to you:
 
 please note that the territories with the asterisk have notes.
 ````
+
+or for a group
+
+````text
+GROUP <name>,
+your assigned territories can be found here:
+<url>
+...
+(rest similar as for individual person)
+````
+
 
 # Developer Notes
 

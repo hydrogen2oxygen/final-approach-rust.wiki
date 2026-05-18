@@ -72,6 +72,9 @@ your assigned territories can be found here:
 (rest similar as for individual person)
 ````
 
+* There is a **SWITCH** for the use of a **UUID** or **PERMANENT LINKS**, for congregations which will use only the paper format
+* * Permanent Links use the TerritoryNumber as ID
+* * The Dashboard online will show then the entire map of the congregation
 
 # Developer Notes
 

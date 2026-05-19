@@ -74,7 +74,13 @@ your assigned territories can be found here:
 
 * There is a **SWITCH** for the use of a **UUID** or **PERMANENT LINKS**, for congregations which will use only the paper format
 * * Permanent Links use the TerritoryNumber as ID
-* * The Dashboard online will show then the entire map of the congregation
+* * The Dashboard online will show then the entire map of the congregation (upload during sync)
+
+* I can go to the **SETTINGS** and 
+* * Setup the name of the congregation
+* * Set the translation texts for relevant reports and Whatsapp ClipBoard texts and so on
+* * Setup the PHP API (generate UUID for the file name and the password), which generates the file in the root folder
+* * 
 
 # Developer Notes
 

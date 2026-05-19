@@ -25,6 +25,7 @@
 * I assign a preacher (**ASSIGNEE**) to a territory and a new **RegistryEntry** appears. If more than 20 entries exist, the first in the list will be deleted.
 * I can "register" a **TERRITORY** and a new **RegistryEntry** will be added, flagged as "registered". This does not change the time limit an assignee has to work the territory.
 * If a ASSIGNEE does not exist, I can enter the new name into the inputfield
+* An ASSIGNEE receives a UUID to their online DASHBOARD
 * I can also **flag** an **ASSIGNEE** as a **GROUP**
 * I see the **name** of the **ASSIGNEE** in the map inside the polygon of a territory
 * Territories assigned to the Congregation are green, every other is
@@ -97,6 +98,9 @@ This is an online only persona
 This is an online only persona
 
 * I receive a link (includes a UUID) to my dashboard, with all territories and details like Assigned Date and link to the territory
+
+# Notes on documentation
+* Make a video on how to use the feature "Drag Website to Dashboard on my Smartphone" (Android and iPhone) and help others how to set it up
 
 # Developer Notes
 

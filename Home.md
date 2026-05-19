@@ -19,6 +19,13 @@
 * If it is assigned to a **TERRITORY** and I want to delete it, a dialogue appears asking if I'm sure
 * I can delete a map design without a territory directly, without security question
 
+One more thing ...
+
+#### Foreign-Language Group
+* I can setup a foreign language group
+* * Give it a name
+* * Assign a territory to the foreign language group
+
 ### Manager Persona
 * I switch to the **Manager Persona** with **F3**
 * As a **MANAGER** I click on a map and a modular dialog opens
@@ -83,6 +90,11 @@ your assigned territories can be found here:
 * * Setup the PHP API (generate UUID for the file name and the password), which generates the file in the root folder
 * * Set the SWITCH between UUID or PERMANENT LINKS with a button that syncs everything immediately online (with a warning that all data will be replaced)
 * I can print all territories as **PDF** files, with 4 territories on one page with the number and name with just on button and the files are stored with the format <number1>_<number2>_<number3>_<number4>.pdf, in order that I can find them in the folder "data/pdf"
+
+#### Foreign Language Group
+* The group dashboard shows the own territories
+* The export of reports is done separately, the file name includes the name of the group instead of the congregation name
+* The overview of the territories is shown separately
 
 ### Group Leader Persona
 This is an online only persona

@@ -83,6 +83,20 @@ your assigned territories can be found here:
 * * Set the SWITCH between UUID or PERMANENT LINKS with a button that syncs everything immediately online (with a warning that all data will be replaced)
 * I can print all territories as **PDF** files, with 4 territories on one page with the number and name with just on button and the files are stored with the format <number1>_<number2>_<number3>_<number4>.pdf, in order that I can find them in the folder "data/pdf"
 
+### Group Leader Persona
+This is an online only persona
+
+* I receive a link (includes a UUID) with all details about the territories assigned to preachers, which includes data like
+* * Territory Number and Name
+* * Assigned Date
+* * Shortened Name ("P.L.")
+* * Link to the territory
+* And I can see the territories assigned to the group as well
+
+### Preacher Persona
+This is an online only persona
+
+* I receive a link (includes a UUID) to my dashboard, with all territories and details like Assigned Date and link to the territory
 
 # Developer Notes
 

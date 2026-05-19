@@ -80,7 +80,7 @@ your assigned territories can be found here:
 * * Setup the name of the congregation
 * * Set the translation texts for relevant reports and Whatsapp ClipBoard texts and so on
 * * Setup the PHP API (generate UUID for the file name and the password), which generates the file in the root folder
-* * 
+* I can print all territories as **PDF** files, with 4 territories on one page with the number and name with just on button and the files are stored with the format <number1>_<number2>_<number3>_<number4>.pdf, in order that I can find them in the folder "data/pdf"
 
 # Developer Notes
 
